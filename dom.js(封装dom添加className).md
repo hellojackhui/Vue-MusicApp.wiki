@@ -1,10 +1,10 @@
-//dom.js
-//createTime:2017.11.5
-//Author:Jackhui
+//dom.js<br>
+//createTime:2017.11.5<br>
+//Author:Jackhui<br>
 
-
+```
 export function addClass(el, className) {
-  if(hasClass(el, className)){
+  if(hasClass(el, className)) {
     return  
   }
   let newClass = el.className.split(' ')
@@ -15,4 +15,4 @@ export function addClass(el, className) {
 export function hasClass(el, className) {
   let reg = new regExp('(^|\\s)' + className + '(^\\\s)')
   return reg.test(el.className)
-}
+}```
